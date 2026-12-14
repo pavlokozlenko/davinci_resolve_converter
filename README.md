@@ -54,3 +54,4 @@ chmod +x davinci_script.sh
 ```bash
 ./davinci_script.sh
 ```
+І користуємося
