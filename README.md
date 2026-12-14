@@ -35,7 +35,11 @@ kdialog --version
 # Інсталювання та використання davinci_script.sh
 Логіка роботи скрипта банальна, використовується bash, kdialog для вибору файлу і кодека через if/else.
 В репозиторії є файл [davinci_script.sh}(davinci_script.sh), його можете завантажити або скопіювати вміст.
-## Робимо скрипт виконавчим
-### chmod +x davinci_script.sh
-## Запускаємо скрипт 
-### ./davinci_script.sh
+### Робимо скрипт виконавчим
+```bash
+chmod +x davinci_script.sh
+```
+### Запускаємо скрипт 
+```bash
+./davinci_script.sh
+```
