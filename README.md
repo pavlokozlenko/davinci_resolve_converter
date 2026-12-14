@@ -43,6 +43,32 @@ sudo dnf install kdialog
 ```bash
 kdialog --version
 ```
+# Інсталяція FFMPEG
+
+FFMPEG використовується для перекодування відеоматеріалу
+
+### Для Debian/Ubuntu подібних
+```bash
+sudo apt install ffmpeg
+```
+
+### Для Arch Linux подібних
+
+```bash
+sudo pacman -S ffmpeg
+```
+
+### Для Fedora подібних
+
+```bash
+sudo dnf install ffmpeg
+```
+## Перевірка встановлення
+
+```bash
+kdialog --version
+```
+
 # Інсталювання та використання davinci_script.sh
 Логіка роботи скрипта банальна, використовується bash, kdialog для вибору файлу і кодека через if/else.
 В репозиторії є файл [davinci_script.sh](davinci_script.sh), його можете завантажити або скопіювати вміст.
