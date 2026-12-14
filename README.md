@@ -1,2 +1,30 @@
 # davinci_resolve_converter
 Скрипт-помічник для конвертування файлів (імпорт/експорт) для DaVinci Resolve
+
+Цей скрипт дозволяє конвертувати ваші відео для DaVinci Resolve Free (Linux)
+
+# Інсталяція Kdialog
+
+## Для діалогового меню використовується [kdialog](https://github.com/KDE/kdialog), його можна встановити в усіх дистрибутивах
+
+### Для Debian/Ubuntu подібних
+```bash
+sudo apt install kdialog
+```
+
+### Для Arch Linux подібних
+
+```bash
+sudo pacman -S kdialog
+```
+
+### Для Fedora подібних
+
+```bash
+sudo dnf install kdialog
+```
+## Перевірка встановлення
+
+```bash
+kdialog --version
+```
