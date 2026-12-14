@@ -5,7 +5,12 @@
 
 Для імпорту в DaVinci є наступні кодеки
 
+- ProRes 422 (-c:v prores_ks -profile:v 3 -c:a pcm_s16le)
+- DNxHR SQ (-c:v dnxhd -profile:v dnxhr_sq -c:a pcm_s16le)
+- DNxHR HQ (-c:v dnxhd -profile:v dnxhr_hq -c:a pcm_s16le)
+- AV1 libsvtav1 (-c:v libsvtav1 -crf 22 -preset 4 -c:a pcm_s16le)
 
+Насамперед, AV1 може безпроблемо програватися в DaVinci Resolve Free, тож цей параметр інснує якщо у вас обмежений дисковий простір, і ви не хочете використовувати проміжний формат. 
 
 # Інсталяція Kdialog
 
