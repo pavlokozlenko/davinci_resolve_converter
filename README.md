@@ -10,6 +10,12 @@
 - DNxHR HQ (-c:v dnxhd -profile:v dnxhr_hq -c:a pcm_s16le)
 - AV1 libsvtav1 (-c:v libsvtav1 -crf 22 -preset 4 -c:a pcm_s16le)
 
+Для експорту вже прорендероного відео з DaVinci (перекодування у стиснений формат) є наступні кодеки
+
+- AV1 libsvtav1 (-c:v libsvtav1 -crf 22 -preset 4 -c:a aac -b:a 320k)
+- H.264 (-c:v libx264 -preset slow -crf 18 -c:a aac -b:a 320k)
+- H.265 (-c:v libx265 -preset slow -crf 20 -tag:v hvc1 -c:a aac -b:a 320k)
+
 Насамперед, AV1 може безпроблемо програватися в DaVinci Resolve Free, тож цей параметр інснує якщо у вас обмежений дисковий простір, і ви не хочете використовувати проміжний формат. 
 
 # Інсталяція Kdialog
