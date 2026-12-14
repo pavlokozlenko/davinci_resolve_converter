@@ -88,4 +88,4 @@ chmod +x davinci_script.sh
 ```bash
 ./davinci_script.sh
 ```
-І користуємося
+Обираємо кодек для потрібної дії і користуємося!
