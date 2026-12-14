@@ -3,14 +3,14 @@
 
 Цей скрипт дозволяє конвертувати ваші відео для DaVinci Resolve Free (Linux)
 
-Для імпорту в DaVinci є наступні кодеки
+### Для імпорту в DaVinci є наступні кодеки
 
 - ProRes 422 (-c:v prores_ks -profile:v 3 -c:a pcm_s16le)
 - DNxHR SQ (-c:v dnxhd -profile:v dnxhr_sq -c:a pcm_s16le)
 - DNxHR HQ (-c:v dnxhd -profile:v dnxhr_hq -c:a pcm_s16le)
 - AV1 libsvtav1 (-c:v libsvtav1 -crf 22 -preset 4 -c:a pcm_s16le)
 
-Для експорту вже прорендероного відео з DaVinci (перекодування у стиснений формат) є наступні кодеки
+### Для експорту вже прорендероного відео з DaVinci (перекодування у стиснений формат) є наступні кодеки
 
 - AV1 libsvtav1 (-c:v libsvtav1 -crf 22 -preset 4 -c:a aac -b:a 320k)
 - H.264 (-c:v libx264 -preset slow -crf 18 -c:a aac -b:a 320k)
